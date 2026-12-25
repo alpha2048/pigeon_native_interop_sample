@@ -1,0 +1,9 @@
+name: pigeon_interop_workspace
+description: Pigeon Native Interop vs Platform Channel sample apps managed as a pub workspace.
+publish_to: none
+environment:
+  sdk: ^3.13.0
+workspace:
+  - apps/native_interop
+  - apps/method_channel
+  - packages/interop_shared

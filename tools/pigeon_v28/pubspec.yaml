@@ -1,0 +1,9 @@
+name: pigeon_v28_tool
+description: >-
+  Runs Pigeon 28.1.0 for apps/method_channel. Not a workspace member, because
+  the workspace resolves pigeon 30.0.0 for apps/native_interop.
+publish_to: none
+environment:
+  sdk: ^3.13.0
+dev_dependencies:
+  pigeon: 28.1.0
